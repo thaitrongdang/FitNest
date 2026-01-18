@@ -65,7 +65,7 @@ export function LandingPage({ onSignIn }: LandingPageProps) {
                   </h1>
                   
                   <p className="text-lg sm:text-xl text-muted-foreground max-w-lg mx-auto lg:mx-0">
-                    Connect with compatible Ho Chi Minh City students through intelligent AI matching.
+                    Connect with compatible Ho Chi Minh City students through Lifestyle Questionnaire.
                   </p>
                 </div>
 
